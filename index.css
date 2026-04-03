@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  background: #2c1f33;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main Wrapper */
+.wrapper {
+  background: #f1f1f1;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Box Container (for 3D effect) */
+.box-container {
+  perspective: 1000px;
+}
+
+/* Box */
+.box {
+  width: 450px;
+  height: 180px;
+  background: orange;
+  color: white;
+  font-size: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.6s ease;
+  border-radius: 5px;
+}
+
+/* Buttons */
+.controls {
+  margin-top: 15px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 14px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d5bb5;
+}
+
+.reset {
+  background: #444;
+}

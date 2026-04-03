@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Flip Box UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <!-- Box -->
+    <div class="box-container">
+      <div id="box" class="box">Flip Me</div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="controls">
+      <button onclick="flip('left')">Flip Left</button>
+      <button onclick="flip('right')">Flip Right</button>
+      <button onclick="flip('top')">Flip Top</button>
+      <button onclick="flip('bottom')">Flip Bottom</button>
+      <button class="reset" onclick="resetBox()">Revert!</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
